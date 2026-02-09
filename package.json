@@ -55,7 +55,7 @@
     "sqlite3": "^5.1.7"
   },
   "devDependencies": {
-    "@eslint/js": "^9.0.0",
+    "@eslint/js": "^10.0.1",
     "eslint": "^9.26.0",
     "node-mocks-http": "^1.17.2",
     "prettier": "^3.5.3",
